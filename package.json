@@ -1,0 +1,37 @@
+{
+  "name": "disk-tools",
+  "version": "1.0.0",
+  "description": "Modular disk management tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "disk-tools": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["disk", "cleanup", "archive", "sync"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "archiver": "^6.0.1",
+    "unzipper": "^0.10.14",
+    "glob": "^10.3.10",
+    "chalk": "^5.3.0",
+    "ora": "^7.0.1",
+    "prompts": "^2.4.2",
+    "rsync": "^0.6.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@types/archiver": "^6.0.2",
+    "@types/unzipper": "^0.10.9",
+    "@types/prompts": "^2.4.9",
+    "@types/rsync": "^0.4.3",
+    "typescript": "^5.3.2",
+    "tsx": "^4.7.0"
+  }
+}
